@@ -13,7 +13,13 @@
 
 **Android 8.0+** · **Native Kotlin + Compose** · **Fully offline** · **GPL-3.0-or-later**
 
-**[Download the signed APK](https://github.com/byisaacbishop1-del/inhale-android/releases/latest)** · [Help test the first session](https://github.com/byisaacbishop1-del/inhale-android/issues/1)
+## Install on Android
+
+**[Download INHALE 1.0 (.apk)](https://github.com/byisaacbishop1-del/inhale-android/releases/download/v1.0/INHALE-1.0-signed.apk)** · [Release notes and checksum](https://github.com/byisaacbishop1-del/inhale-android/releases/tag/v1.0)
+
+Open the downloaded APK on your Android 8.0+ phone. If Android asks you to allow installs from your browser or Files app, you can turn that permission off again after installing. No GitHub account needed.
+
+[Help test the first session](https://github.com/byisaacbishop1-del/inhale-android/issues/1)
 
 ## What you get
 
