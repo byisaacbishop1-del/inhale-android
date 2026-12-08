@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">INHALE breathing arc icon</title>
+  <path fill="#181A17" d="M18 18H90V90H18Z"/>
+  <path fill="none" stroke="#F1F3E8" stroke-width="8.5" stroke-linecap="round" d="M54 31C41.2 31 31 41.2 31 54C31 59.6 33 64.8 36.3 68.9M54 77C66.8 77 77 66.8 77 54C77 48.4 75 43.2 71.7 39.1"/>
+  <circle fill="#CEF932" cx="54" cy="54" r="5.7"/>
+</svg>
