@@ -17,12 +17,12 @@ jobs:
           unzip -q inhale-source-staged.zip -d "$staged"
           test -f "$staged/inhale-android/LICENSE"
           test -f "$staged/inhale-android/docs/inhale-cover.svg"
-          git rm -- inhale-source-staged.zip .github/workflows/publish-inhale-source.yml
+          git rm -- inhale-source-staged.zip
+          rm -- "$staged/inhale-android/.github/workflows/build.yml"
           cp -a "$staged/inhale-android/." .
           git add -A
           git -c core.whitespace=cr-at-eol diff --cached --check -- README.md docs/inhale-cover.svg
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Publish INHALE 1.0 Android source'
-          git tag v1.0
-          git push --atomic origin HEAD:refs/heads/main refs/tags/v1.0
+          git push origin HEAD:refs/heads/main
