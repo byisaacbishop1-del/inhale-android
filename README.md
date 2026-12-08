@@ -1,4 +1,4 @@
-![INHALE. A breathing app that asks nothing of you.](docs/inhale-cover.svg)
+[![INHALE’s practice wheel and active breathing session, captured on an Android emulator](https://github.com/byisaacbishop1-del/inhale-android/releases/download/v1.0/INHALE-cover.png)](https://github.com/byisaacbishop1-del/inhale-android/releases/tag/v1.0)
 
 <p align="center">
   <a href="#what-you-get">What you get</a> ·
@@ -13,7 +13,7 @@
 
 **Android 8.0+** · **Native Kotlin + Compose** · **Fully offline** · **GPL-3.0-or-later**
 
-[See releases](https://github.com/byisaacbishop1-del/inhale-android/releases) · [Help test the first session](https://github.com/byisaacbishop1-del/inhale-android/issues/1)
+**[Download the signed APK](https://github.com/byisaacbishop1-del/inhale-android/releases/latest)** · [Help test the first session](https://github.com/byisaacbishop1-del/inhale-android/issues/1)
 
 ## What you get
 
@@ -45,7 +45,7 @@ Output: `app/build/outputs/apk/release/app-release-unsigned.apk`. F-Droid’s ma
 - `audio/` and `haptics/`: local sound synthesis and Android vibration cues.
 - `fastlane/`: proposed F-Droid listing copy and release notes.
 
-The artwork above is a cover illustration, not a screenshot.
+The cover uses screenshots of INHALE 1.0 running on an Android emulator.
 
 ## Licence
 
