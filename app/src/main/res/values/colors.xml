@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#FF0F100F</color>
+    <color name="paper">#FFF3F3F0</color>
+    <color name="dot_off">#FF2E2F2C</color>
+    <color name="calm">#FF0381ED</color>
+    <color name="sleep">#FFAE78D2</color>
+    <color name="energy">#FFFC7B00</color>
+    <color name="focus">#FFCEF932</color>
+    <color name="recover">#FF00A346</color>
+    <color name="perform">#FFFBD12C</color>
+    <color name="deep">#FFFF2B47</color>
+    <color name="kids">#FFFF9FF3</color>
+</resources>

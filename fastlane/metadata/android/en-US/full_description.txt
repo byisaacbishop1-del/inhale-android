@@ -1,0 +1,5 @@
+INHALE. is a free, offline breathwork app for Android. Browse 68 techniques on a colour-coded wheel, pick a length, and follow a field of dots that fills on the inhale and drains on the exhale.
+
+• Browse by category and see the pattern, intensity, and instructions before you begin.
+• Follow optional sound and vibration cues. Tap the dot field to pause.
+• No accounts, ads, subscriptions, analytics, or Internet permission. Preferences stay on your device.

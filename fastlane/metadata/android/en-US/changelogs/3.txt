@@ -1,0 +1,1 @@
+First non-debug release. Session timing stays accurate when frames are dropped, cues stop when paused or muted, and dismissed safety prompts cannot start a session. No interface changes.
