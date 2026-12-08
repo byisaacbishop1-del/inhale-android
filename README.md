@@ -13,6 +13,8 @@
 
 **Android 8.0+** · **Native Kotlin + Compose** · **Fully offline** · **GPL-3.0-or-later**
 
+[See releases](https://github.com/byisaacbishop1-del/inhale-android/releases) · [Help test the first session](https://github.com/byisaacbishop1-del/inhale-android/issues/1)
+
 ## What you get
 
 | | |
